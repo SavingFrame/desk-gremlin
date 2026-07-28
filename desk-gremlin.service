@@ -1,0 +1,14 @@
+[Unit]
+Description=Desk Gremlin PC stats server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/archie/.local/bin/uv run /home/archie/Projects/esp32/pc_stats.py
+WorkingDirectory=/home/archie/Projects/esp32
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,4 @@
+.pio/
+__pycache__/
+include/config.h
+pc_config.py
